@@ -1,0 +1,55 @@
+<div class="login-wrapper">
+  
+  <div class="brand-side">
+    <div class="overlay">
+      <h1>Seu refúgio espera por você.</h1>
+      <p>Gerencie suas reservas e encontre o descanso perfeito.</p>
+    </div>
+  </div>
+
+  <div class="form-side">
+    <div class="form-container">
+      <div class="header">
+        <h2>Bem-vindo de volta</h2>
+        <p class="subtitle">Insira seus dados para acessar o sistema.</p>
+      </div>
+
+      <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+        
+        <div class="input-group">
+          <label for="email">E-mail</label>
+          <input 
+            id="email" 
+            type="email" 
+            formControlName="email" 
+            placeholder="ex: nome@email.com"
+            [class.error-border]="loginForm.get('email')?.invalid && loginForm.get('email')?.touched">
+        </div>
+
+        <div class="input-group">
+          <div class="label-row">
+            <label for="password">Senha</label>
+            <a href="#" class="forgot-pass">Esqueceu a senha?</a>
+          </div>
+          <input 
+            id="password" 
+            type="password" 
+            formControlName="password" 
+            placeholder="••••••••"
+            [class.error-border]="loginForm.get('password')?.invalid && loginForm.get('password')?.touched">
+        </div>
+
+        <div *ngIf="errorMessage" class="error-banner">
+          <i class="icon-warning">!</i> {{ errorMessage }}
+        </div>
+
+        <button type="submit" [disabled]="loginForm.invalid" class="btn-primary">
+          Entrar na Plataforma
+        </button>
+
+        <p class="footer-text">
+          Ainda não tem conta? <a href="#">Cadastre-se</a>
+      </form>
+    </div>
+  </div>
+</div>
