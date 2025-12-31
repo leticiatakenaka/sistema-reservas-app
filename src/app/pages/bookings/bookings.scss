@@ -1,0 +1,169 @@
+// --- Paleta de Cores da Identidade Visual ---
+$primary-green: #388E3C; // Verde do botão de login
+$secondary-blue-bg: #E8F0FE; // Azul claro dos inputs de login
+$text-dark: #333333; // Cor para títulos
+$text-medium: #555555; // Cor para texto do corpo
+$border-light: #E0E0E0; // Cor de bordas suaves
+$white: #FFFFFF;
+
+// Cores para os Status (Harmonizadas)
+$status-confirmed-bg: $primary-green;
+$status-confirmed-text: $white;
+$status-pending-bg: #FFC107; // Amarelo dourado
+$status-pending-text: #212121;
+$status-cancelled-bg: #D32F2F; // Vermelho terracota
+$status-cancelled-text: $white;
+$status-completed-bg: #757575; // Cinza neutro
+$status-completed-text: $white;
+
+// --- Estilos Gerais ---
+.bookings-container {
+  max-width: 1200px;
+  margin: 3rem auto; // Mais margem superior para respiro
+  padding: 2rem;
+  background-color: $white;
+  border-radius: 12px; // Bordas mais arredondadas
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08); // Sombra mais suave e difusa
+
+  // Título com fonte serifada para combinar com o login
+  h2 {
+    font-family: 'Georgia', serif; // Use a mesma fonte serifada do login se souber o nome
+    font-size: 2rem;
+    color: $text-dark;
+    margin-bottom: 2rem;
+    font-weight: normal; // Serifadas ficam elegantes sem negrito
+  }
+}
+
+// --- Estilos da Tabela ---
+.bookings-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid $border-light;
+  border-radius: 8px;
+  overflow: hidden; // Para o border-radius funcionar no thead
+
+  thead {
+    th {
+      background-color: $secondary-blue-bg; // Cabeçalho azul claro
+      color: $text-medium;
+      font-weight: 600;
+      text-transform: uppercase;
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      padding: 1.2rem 1rem;
+      text-align: left;
+      border-bottom: 1px solid $border-light;
+    }
+  }
+
+  tbody {
+    tr {
+      transition: background-color 0.2s ease;
+
+      &:hover {
+        background-color: #F5F5F5; // Cinza muito claro no hover
+      }
+
+      td {
+        padding: 1.2rem 1rem;
+        vertical-align: middle;
+        border-bottom: 1px solid $border-light;
+        color: $text-medium;
+        font-size: 0.95rem;
+
+        // Destaque para o nome do imóvel com a cor primária
+        &:first-child {
+          font-weight: 500;
+          color: $primary-green;
+        }
+      }
+
+      &:last-child td {
+        border-bottom: none;
+      }
+    }
+  }
+}
+
+// --- Badges de Status ---
+.status-badge {
+  display: inline-block;
+  padding: 0.35em 0.85em;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 50px;
+  text-align: center;
+  min-width: 90px;
+  letter-spacing: 0.03em;
+
+  &.confirmada {
+    background-color: $status-confirmed-bg;
+    color: $status-confirmed-text;
+  }
+
+  &.pendente {
+    background-color: $status-pending-bg;
+    color: $status-pending-text;
+  }
+
+  &.cancelada {
+    background-color: $status-cancelled-bg;
+    color: $status-cancelled-text;
+  }
+
+  &.concluida {
+    background-color: $status-completed-bg;
+    color: $status-completed-text;
+  }
+}
+
+// --- Botão de Ação (Refinado) ---
+.btn-details {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  
+  // Padding reduzido: mais compacto verticalmente, mas largo horizontalmente para clique
+  padding: 0.4rem 1rem; 
+  
+  // Borda fina (1px) traz mais sofisticação que a de 2px
+  border: 1px solid $primary-green; 
+  
+  background-color: transparent;
+  color: $primary-green;
+  
+  // Bordas levemente arredondadas (4px ou 6px é o padrão de UI moderno)
+  border-radius: 4px; 
+  
+  font-size: 0.8rem; // Fonte ligeiramente menor
+  font-weight: 600;
+  text-transform: uppercase; // Opcional: deixa o botão com cara de "comando"
+  letter-spacing: 0.05em;
+  
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  text-decoration: none;
+
+  &:hover {
+    background-color: $primary-green;
+    color: #fff; // Usa branco direto ou a variável $white
+    transform: translateY(-1px); // Um leve "lift" ao passar o mouse
+    box-shadow: 0 2px 5px rgba(56, 142, 60, 0.2); // Sombra suave
+  }
+
+  &:active {
+    transform: translateY(0); // Volta ao lugar ao clicar
+  }
+}
+// --- Empty State ---
+.empty-state {
+  text-align: center;
+  padding: 3rem;
+  color: $text-medium;
+  font-size: 1.1rem;
+  background-color: #F9F9F9;
+  border-radius: 8px;
+  border: 2px dashed $border-light;
+}

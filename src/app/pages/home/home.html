@@ -1,0 +1,104 @@
+<header>
+  <div class="container nav-bar">
+    <div class="logo">TravelApp</div>
+    <div class="nav-links">
+      <button>Cadastre sua propriedade</button>
+      <button>Login</button>
+      <button class="btn-primary">Criar conta</button>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="container">
+    <h1>Encontre sua próxima estadia</h1>
+    <p>Busque ofertas em hotéis, casas e muito mais...</p>
+    
+    <div class="search-wrapper">
+      <div class="search-box">
+        <div class="input-group">
+          <span class="icon">🛏️</span>
+          <input type="text" placeholder="Para onde você vai?">
+        </div>
+        <div class="input-group">
+          <span class="icon">📅</span>
+          <input type="text" placeholder="Check-in - Check-out">
+        </div>
+        <div class="input-group">
+          <span class="icon">👤</span>
+          <input type="text" placeholder="2 adultos · 0 crianças">
+        </div>
+        <button class="btn-search">Pesquisar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container results-section">
+  
+  <aside class="filters">
+    <div class="filter-block">
+      <h4>Filtrar por:</h4>
+      <label class="checkbox-item"><input type="checkbox"> Cancelamento grátis</label>
+      <label class="checkbox-item"><input type="checkbox"> Café da manhã incluso</label>
+      <label class="checkbox-item"><input type="checkbox"> Piscina</label>
+    </div>
+    <div class="filter-block">
+      <h4>Preço por diária</h4>
+      <label class="checkbox-item"><input type="checkbox"> R$ 0 - R$ 200</label>
+      <label class="checkbox-item"><input type="checkbox"> R$ 200 - R$ 500</label>
+      <label class="checkbox-item"><input type="checkbox"> R$ 500 +</label>
+    </div>
+  </aside>
+
+  <main class="hotel-list">
+    
+    <div class="card-hotel">
+      <div class="card-image" style="background-color: #ddd; background-image: url('https://placehold.co/300x250/8854d0/ffffff?text=Hotel+Image');"></div>
+      <div class="card-info">
+        <div class="info-header">
+          <h3>Hotel Royal Pastel</h3>
+          <div class="rating-badge">8.9</div>
+        </div>
+        <span class="location">Belo Horizonte - 500m do centro</span>
+        <p class="description">Quarto Deluxe com cama King Size. Vista para a cidade, design moderno e ar-condicionado.</p>
+        <div class="card-footer">
+          <div class="perks">
+            <strong>Café da manhã incluído</strong>
+            <span class="green-text">Cancelamento GRÁTIS</span>
+          </div>
+          <div class="price-block">
+            <span class="price-label">2 diárias, 2 adultos</span>
+            <span class="price-value">R$ 680</span>
+            <span class="taxes">Impostos e taxas incluídos</span>
+            <button class="btn-select">Ver disponibilidade</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card-hotel">
+      <div class="card-image" style="background-color: #ddd; background-image: url('https://placehold.co/300x250/FFC107/333333?text=Pousada+Image');"></div>
+      <div class="card-info">
+        <div class="info-header">
+          <h3>Pousada Violeta Moderna</h3>
+          <div class="rating-badge">9.2</div>
+        </div>
+        <span class="location">Savassi - Ótima localização</span>
+        <p class="description">Estúdio inteiro recém reformado. Cozinha compacta, decoração minimalista e Wi-Fi.</p>
+        <div class="card-footer">
+          <div class="perks">
+            <strong>Sem pré-pagamento</strong>
+          </div>
+          <div class="price-block">
+            <span class="price-label">2 diárias, 2 adultos</span>
+            <span class="price-value">R$ 450</span>
+            <span class="taxes">+R$ 50 de taxas</span>
+            <button class="btn-select">Ver disponibilidade</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>

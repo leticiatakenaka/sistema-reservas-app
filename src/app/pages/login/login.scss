@@ -1,0 +1,164 @@
+/* Variáveis para consistência */
+:root {
+  --primary-color: #2E7D32; /* Verde Floresta */
+  --primary-hover: #1B5E20;
+  --text-dark: #1F2937;
+  --text-gray: #6B7280;
+  --bg-input: #F9FAFB;
+  --border-input: #E5E7EB;
+  --error-color: #DC2626;
+}
+
+.login-wrapper {
+  display: flex;
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif; /* Fonte limpa */
+}
+
+/* Lado da Imagem */
+.brand-side {
+  flex: 1;
+  background-image: url('https://images.unsplash.com/photo-1587061949409-02df41d5e562?q=80&w=2070&auto=format&fit=crop'); /* Exemplo de imagem de sítio */
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  padding: 3rem;
+  color: white;
+}
+
+/* Gradiente para o texto da imagem ficar legível */
+.brand-side .overlay {
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+  width: 100%;
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.brand-side h1 {
+  font-family: 'Playfair Display', serif; /* Toque rústico/elegante */
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Lado do Formulário */
+.form-side {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  padding: 2rem;
+}
+
+.form-container {
+  width: 100%;
+  max-width: 400px;
+}
+
+.header { margin-bottom: 2rem; }
+.header h2 { font-size: 1.8rem; color: var(--text-dark); margin-bottom: 0.5rem; }
+.subtitle { color: var(--text-gray); font-size: 0.95rem; }
+
+/* Inputs Modernos */
+.input-group { margin-bottom: 1.5rem; }
+
+.input-group label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-dark);
+  margin-bottom: 0.5rem;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border-input);
+  border-radius: 8px; /* Arredondado suave */
+  background-color: var(--bg-input);
+  font-size: 1rem;
+  transition: all 0.2s;
+  box-sizing: border-box; /* Importante para não quebrar layout */
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.1); /* Glow verde suave */
+  background-color: white;
+}
+
+.input-group input.error-border {
+  border-color: var(--error-color);
+  background-color: #FEF2F2;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 1rem; 
+  
+  background-color: #2E7D32; 
+  color: #ffffff;
+  
+  border: none;
+  border-radius: 8px;
+  font-weight: 700; 
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(46, 125, 50, 0.2); 
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: #1B5E20;
+  transform: translateY(-1px); 
+  box-shadow: 0 6px 8px rgba(46, 125, 50, 0.3);
+}
+
+.btn-primary:disabled {
+  background-color: #E5E5E5; 
+  color: #A3A3A3;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+.label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.forgot-pass, .footer-text a {
+  color: var(--primary-color);
+  font-size: 0.875rem;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer-text {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 0.875rem;
+  color: var(--text-gray);
+}
+
+.error-banner {
+  background-color: #FEF2F2;
+  color: var(--error-color);
+  padding: 0.75rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .login-wrapper { flex-direction: column; }
+  .brand-side { display: none; }
+}
